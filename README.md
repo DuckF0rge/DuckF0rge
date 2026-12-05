@@ -25,19 +25,13 @@
   <tr>
     <td align="right"><b>Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=cs,nodejs,express,vite,spring" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,vite,spring" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>Databases</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,mongodb,supabase" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Desktop & Scripting</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=cs,py" />
     </td>
   </tr>
   <tr>

@@ -18,6 +18,8 @@ security tools and like understanding how things break.
 - Threat intelligence & malware triage tooling
 - IoT security (ESP32, MQTT) and blockchain-based access control
 - Applied cryptography
+- Penetration testing & ethical hacking
+- Risk assestment 
 
 ## 🔐 Featured project
 

@@ -31,7 +31,11 @@ security tools and like understanding how things break.
 - **[BugBoard26-BackEnd](https://github.com/DuckF0rge/BugBoard26-BackEnd)** / **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (back end), Java, SpringBoot. Realizzata la base di dati SQL per il completamento dell'esame di Database I.
 - **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** / **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (front end), Java Swing. Applicativo realizzato per il completamento dell'esame di Programmazione Object Oriented. 
 - **[QUICKSKETCH](https://github.com/DuckF0rge/QUICKSKETCH)** – university project, JavaScript. SPA-Web App realizzata per il completamento dell'esame di Web Technologies.
-- **[Tirocinio-PRISCA-Lab](https://github.com/DuckF0rge/Tirocinio-PRISCA-Lab)** – internship project, Python. Realizzata una Rete Bayesiana per il calcolo della fiducia di robot ingannevoli, con ausilio di Pepper. 
+- **[Tirocinio-PRISCA-Lab](https://github.com/DuckF0rge/Tirocinio-PRISCA-Lab)** – internship project, Python. Realizzata una Rete Bayesiana per il calcolo della fiducia di robot ingannevoli, con ausilio di Pepper.
+
+## 💻 Personal Project
+
+- **[Vigil-App]** - Work in progress 
 
 ## 🛠️ Tech stack
 
@@ -82,4 +86,5 @@ security tools and like understanding how things break.
 
 ## 📜 Certifications
 
-- Cisco Endpoint Security (in progress)
+- **Cisco Endpoint Security** – Cisco Networking Academy, 2026 · [verify](https://www.netacad.com/courses/endpoint-security?courseLang=it-IT)
+- **Cisco Introduction to Cybersecurity** – Ente, anno · [verify](https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=it-IT&instance_id=dc0847b7-d6fc-4597-bc31-38ddd6b07a2f)

@@ -1,19 +1,39 @@
-👨‍💻 Full-Stack Developer • DuckF0rge
+# Hi, I'm Gaetano 👋
+
+MSc student in Computer Science (Cybersecurity) at the University of Salerno.
+BSc in Computer Science, Federico II (Naples). I build small, well-tested
+security tools and like understanding how things break.
 
 <p>
-  <a href="https://tuosito.it" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio_%E2%86%97-1f242c?style=flat&logo=internet-explorer&logoColor=white" alt="Portfolio" height="26"/>
-  </a>
-  <a href="https://link-al-tuo-cv.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Resume_%E2%86%97-1f242c?style=flat&logo=readthedocs&logoColor=white" alt="Resume" height="26"/>
-  </a>
-  <a href="duckforge@outlook.it">
+  <a href="mailto:duckforge@outlook.it">
     <img src="https://img.shields.io/badge/Email_%E2%86%97-1f242c?style=flat&logo=gmail&logoColor=EA4335" alt="Email" height="26"/>
   </a>
-  <a href="https://linkedin.com/in/tuoprofilo" target="_blank">
+  <a href="https://www.linkedin.com/in/gaetano-angrisani-424632412/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn_%E2%86%97-1f242c?style=flat&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" height="26"/>
   </a>
 </p>
+
+## 🎯 Focus
+
+- Threat intelligence & malware triage tooling
+- IoT security (ESP32, MQTT) and blockchain-based access control
+- Applied cryptography
+
+## 🔐 Featured project
+
+- **[ioc-extractor](https://github.com/DuckF0rge/ioc-extractor)** – static-analysis CLI in Python:
+  file hashing, string extraction, IoC detection and VirusTotal / AbuseIPDB lookups.
+  Includes automated tests (`pytest`) and CI on Python 3.10–3.12.
+
+## 🎓 Academic projects
+
+- **[AppUninaFoodLab](https://github.com/DuckF0rge/AppUninaFoodLab)** – university project, Java. Realizzato per l'esame di Database I 
+- **[BugBoard26-BackEnd](https://github.com/DuckF0rge/BugBoard26-BackEnd)** / **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (back end), Java, SpringBoot. Realizzata la base di dati SQL per il completamento dell'esame di Database I.
+- **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** / **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (front end), Java Swing. Applicativo realizzato per il completamento dell'esame di Programmazione Object Oriented. 
+- **[QUICKSKETCH](https://github.com/DuckF0rge/QUICKSKETCH)** – university project, JavaScript. SPA-Web App realizzata per il completamento dell'esame di Web Technologies.
+- **[Tirocinio-PRISCA-Lab](https://github.com/DuckF0rge/Tirocinio-PRISCA-Lab)** – internship project, Python. Realizzata una Rete Bayesiana per il calcolo della fiducia di robot ingannevoli, con ausilio di Pepper. 
+
+## 🛠️ Tech stack
 
 <table>
   <tr>
@@ -47,9 +67,19 @@
     </td>
   </tr>
   <tr>
+    <td align="right"><b>IoT & Hardware</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=arduino" />
+    </td>
+  </tr>
+  <tr>
     <td align="right"><b>Coding languages</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=c,java,go,solidity" />
+      <img src="https://skillicons.dev/icons?i=py,c,java,go,solidity" />
     </td>
   </tr>
 </table>
+
+## 📜 Certifications
+
+- Cisco Endpoint Security (in progress)

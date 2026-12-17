@@ -28,8 +28,8 @@ security tools and like understanding how things break.
 ## 🎓 Academic projects
 
 - **[AppUninaFoodLab](https://github.com/DuckF0rge/AppUninaFoodLab)** – university project, Java. Realizzato per l'esame di Database I 
-- **[BugBoard26-BackEnd](https://github.com/DuckF0rge/BugBoard26-BackEnd)** / **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (back end), Java, SpringBoot. Realizzata la base di dati SQL per il completamento dell'esame di Database I.
-- **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** / **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (front end), Java Swing. Applicativo realizzato per il completamento dell'esame di Programmazione Object Oriented. 
+- **[BugBoard26-BackEnd](https://github.com/DuckF0rge/BugBoard26-BackEnd)** – university project (back end), Java, SpringBoot. Realizzata la base di dati SQL per il completamento dell'esame di Database I.
+- **[BugBoard26-FrontEnd](https://github.com/DuckF0rge/BugBoard26-FrontEnd)** – university project (front end), Java Swing. Applicativo realizzato per il completamento dell'esame di Programmazione Object Oriented. 
 - **[QUICKSKETCH](https://github.com/DuckF0rge/QUICKSKETCH)** – university project, JavaScript. SPA-Web App realizzata per il completamento dell'esame di Web Technologies.
 - **[Tirocinio-PRISCA-Lab](https://github.com/DuckF0rge/Tirocinio-PRISCA-Lab)** – internship project, Python. Realizzata una Rete Bayesiana per il calcolo della fiducia di robot ingannevoli, con ausilio di Pepper.
 

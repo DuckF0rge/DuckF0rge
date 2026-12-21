@@ -16,7 +16,7 @@ security tools and like understanding how things break.
 ## 🎯 Focus
 
 - Threat intelligence & malware triage tooling
-- IoT security (ESP32, MQTT) and blockchain-based access control
+- IoT security and blockchain-based access control
 - Applied cryptography
 - Penetration testing & ethical hacking
 - Risk assestment 
